@@ -1,0 +1,12 @@
+{
+  "cmake.generator": "Ninja",
+  "cmake.buildDirectory": "${workspaceFolder}/build",
+  "cmake.configureOnOpen": true,
+  "cmake.configureArgs": [
+    "-DCMAKE_BUILD_TYPE=Release",
+    "-DLINK_BUILD_TESTS=OFF",
+    "-DLINK_BUILD_EXAMPLES=OFF",
+    "-DLINK_BUILD_DOCS=OFF",
+    "-DLINK_INSTALL=OFF"
+  ]
+}

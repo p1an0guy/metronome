@@ -1,0 +1,13 @@
+# ninja log v7
+14	94	1757028534348703253	/Users/jonahchan/metronome-github/build/external/JUCE/tools/CMakeFiles/cmake.verify_globs	46c5c441921b28aa
+98	208	1757028534432657369	extras/Build/juceaide/CMakeFiles/juceaide.dir/__/__/__/modules/juce_core/juce_core_CompilationTime.cpp.o	bf1f69f5ab87e085
+97	581	1757028534431696679	extras/Build/juceaide/CMakeFiles/juceaide.dir/__/__/__/modules/juce_graphics/juce_graphics_Sheenbidi.c.o	6880e7a5882fea89
+100	4287	1757028534435163385	extras/Build/juceaide/CMakeFiles/juceaide.dir/__/__/__/modules/juce_data_structures/juce_data_structures.mm.o	d634b5d4c7a41ea
+95	7112	1757028534429960467	extras/Build/juceaide/CMakeFiles/juceaide.dir/__/juce_build_tools/juce_build_tools.cpp.o	eb470035d70751e2
+94	7135	1757028534429190705	extras/Build/juceaide/CMakeFiles/juceaide.dir/Main.cpp.o	b73b1fcbe1e9842d
+98	7479	1757028534432340477	extras/Build/juceaide/CMakeFiles/juceaide.dir/__/__/__/modules/juce_events/juce_events.mm.o	228a02ddc7605d
+99	9471	1757028534433675472	extras/Build/juceaide/CMakeFiles/juceaide.dir/__/__/__/modules/juce_core/juce_core.mm.o	3df6e418fd0138
+96	11976	1757028534431009029	extras/Build/juceaide/CMakeFiles/juceaide.dir/__/__/__/modules/juce_graphics/juce_graphics_Harfbuzz.cpp.o	d0257c566cf985fc
+97	12052	1757028534432035017	extras/Build/juceaide/CMakeFiles/juceaide.dir/__/__/__/modules/juce_graphics/juce_graphics.mm.o	32089778c181f3d9
+96	16914	1757028534430579315	extras/Build/juceaide/CMakeFiles/juceaide.dir/__/__/__/modules/juce_gui_basics/juce_gui_basics.mm.o	cf470d8deb182c53
+16915	17210	1757028551264686240	extras/Build/juceaide/juceaide_artefacts/Custom/juceaide	12de7e71c2928ec3

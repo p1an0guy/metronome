@@ -1,0 +1,15 @@
+{
+	"InstallScripts" : 
+	[
+		"/Users/jonahchan/metronome-github/build/cmake_install.cmake",
+		"/Users/jonahchan/metronome-github/build/external/JUCE/cmake_install.cmake",
+		"/Users/jonahchan/metronome-github/build/external/JUCE/modules/cmake_install.cmake",
+		"/Users/jonahchan/metronome-github/build/external/JUCE/extras/Build/cmake_install.cmake",
+		"/Users/jonahchan/metronome-github/build/external/JUCE/extras/Build/juceaide/cmake_install.cmake",
+		"/Users/jonahchan/metronome-github/build/external/link/cmake_install.cmake",
+		"/Users/jonahchan/metronome-github/build/external/link/include/cmake_install.cmake",
+		"/Users/jonahchan/metronome-github/build/external/link/examples/cmake_install.cmake",
+		"/Users/jonahchan/metronome-github/build/external/link/extensions/abl_link/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
