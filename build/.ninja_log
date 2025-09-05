@@ -1,39 +1,51 @@
 # ninja log v7
-7	71	1757028552267224296	/Users/jonahchan/metronome-github/build/CMakeFiles/cmake.verify_globs	bd5f08cc95124820
-72	90	1757028552332270259	MetronomeLink_artefacts/Release/Metronome Link.app/Contents/Resources/RecentFilesMenuTemplate.nib	be1ef619fdd08b5d
-74	1515	1757028552334756504	external/link/extensions/abl_link/CMakeFiles/link_hut.dir/examples/link_hut/main.c.o	1db59c214580f695
-72	8783	1757028552332708032	external/link/examples/CMakeFiles/LinkHut.dir/linkaudio/AudioEngine.cpp.o	a754df0ddf917011
-73	8789	1757028552333893171	external/link/examples/CMakeFiles/LinkHutSilent.dir/linkaudio/AudioEngine.cpp.o	3556571492fd1beb
-73	8860	1757028552333442476	external/link/examples/CMakeFiles/LinkHut.dir/linkaudio/AudioPlatform_CoreAudio.cpp.o	55906d6c55802d0
-72	13515	1757028552333074858	external/link/examples/CMakeFiles/LinkHut.dir/linkhut/main.cpp.o	52f02fa3255470ca
-73	13520	1757028552334235445	external/link/examples/CMakeFiles/LinkHutSilent.dir/linkhut/main.cpp.o	a4fed9f4cb90ae5c
-71	13582	1757028552331820772	external/link/CMakeFiles/abl_link.dir/extensions/abl_link/src/abl_link.cpp.o	b921db501b2754c4
-13582	13641	1757028565847027625	external/link/libabl_link.a	9eacc718eadc392d
-13515	13689	1757028565780154252	bin/LinkHut	b6a3f8d612881d01
-13520	13689	1757028565784866111	bin/LinkHutSilent	eaf92b9b10793d36
-13641	13736	1757028565906243909	bin/link_hut	79567824d2c6217f
-13641	13764	1757028566027652920	MetronomeLink_artefacts/JuceLibraryCode/MetronomeLink/PkgInfo	23068366720e8c71
-13641	13764	1757028566027652920	/Users/jonahchan/metronome-github/build/MetronomeLink_artefacts/JuceLibraryCode/MetronomeLink/PkgInfo	23068366720e8c71
-13641	13764	1757028566028180938	MetronomeLink_artefacts/JuceLibraryCode/JuceHeader.h	3cf0fc21c16190d2
-13641	13764	1757028566028180938	/Users/jonahchan/metronome-github/build/MetronomeLink_artefacts/JuceLibraryCode/JuceHeader.h	3cf0fc21c16190d2
-13769	13861	1757028566033453780	CMakeFiles/MetronomeLink.dir/external/JUCE/modules/juce_core/juce_core_CompilationTime.cpp.o	a766738a73874bb2
-13767	15841	1757028566031787169	CMakeFiles/MetronomeLink.dir/external/JUCE/modules/juce_graphics/juce_graphics_Sheenbidi.c.o	e0960e4b926419bd
-15842	15946	1757028568107453800	CMakeFiles/MetronomeLink.dir/external/JUCE/modules/juce_audio_processors/juce_audio_processors_ara.cpp.o	1a4e65ee347c2090
-15946	16083	1757028568211649483	CMakeFiles/MetronomeLink.dir/external/JUCE/modules/juce_audio_processors/juce_audio_processors_lv2_libs.cpp.o	c896ed7d23d0e688
-13770	33167	1757028566035552848	CMakeFiles/MetronomeLink.dir/external/JUCE/modules/juce_data_structures/juce_data_structures.mm.o	567a41fb95be25b2
-13768	40851	1757028566032752146	CMakeFiles/MetronomeLink.dir/external/JUCE/modules/juce_events/juce_events.mm.o	c6113ea167ee0594
-13764	59351	1757028566029304111	CMakeFiles/MetronomeLink.dir/source/Main.cpp.o	76e680f66b2bcdda
-13765	59528	1757028566030057172	CMakeFiles/MetronomeLink.dir/source/AudioEngine.cpp.o	ddc0583e15f75a1b
-13861	62845	1757028566126024109	CMakeFiles/MetronomeLink.dir/external/JUCE/modules/juce_audio_utils/juce_audio_utils.mm.o	7c471dfdb89a40d3
-13766	67879	1757028566030579397	CMakeFiles/MetronomeLink.dir/external/JUCE/modules/juce_gui_extra/juce_gui_extra.mm.o	9781a383ab70470a
-33171	72717	1757028585439256535	CMakeFiles/MetronomeLink.dir/external/JUCE/modules/juce_audio_basics/juce_audio_basics.mm.o	c675deb5b2d35ab6
-13765	73330	1757028566029728317	CMakeFiles/MetronomeLink.dir/source/MainComponent.cpp.o	948e845d25144dd8
-16083	78846	1757028568349464045	CMakeFiles/MetronomeLink.dir/external/JUCE/modules/juce_audio_processors/juce_audio_processors.mm.o	54138027ed3bea3c
-59354	80109	1757028611622764886	CMakeFiles/MetronomeLink.dir/external/JUCE/modules/juce_audio_devices/juce_audio_devices.mm.o	38b1463105892f9f
-59528	82464	1757028611796007315	CMakeFiles/MetronomeLink.dir/external/JUCE/modules/juce_dsp/juce_dsp.mm.o	87cbb59b23918d3d
-13769	84245	1757028566034304859	CMakeFiles/MetronomeLink.dir/external/JUCE/modules/juce_core/juce_core.mm.o	76c0bb212a572fba
-40856	85504	1757028593124418773	CMakeFiles/MetronomeLink.dir/external/JUCE/modules/juce_audio_formats/juce_audio_formats.mm.o	973a310952a3f5aa
-13766	96726	1757028566031296325	CMakeFiles/MetronomeLink.dir/external/JUCE/modules/juce_graphics/juce_graphics_Harfbuzz.cpp.o	1ca0774298419fb9
-13767	97235	1757028566032195122	CMakeFiles/MetronomeLink.dir/external/JUCE/modules/juce_graphics/juce_graphics.mm.o	7c5c347dbc321bed
-13766	117071	1757028566030961095	CMakeFiles/MetronomeLink.dir/external/JUCE/modules/juce_gui_basics/juce_gui_basics.mm.o	e7ff13e11a824e8c
-117072	117609	1757028669340368221	MetronomeLink_artefacts/Release/Metronome Link.app/Contents/MacOS/Metronome Link	818c33d92e61bf2
+9	73	1757042751971911453	/Users/jonahchan/metronome-github/build/CMakeFiles/cmake.verify_globs	bd5f08cc95124820
+73	103	1757042752036379165	MetronomeLink_artefacts/Release/Metronome Link.app/Contents/Resources/RecentFilesMenuTemplate.nib	be1ef619fdd08b5d
+77	419	1757042752040374816	external/link/extensions/abl_link/CMakeFiles/link_hut.dir/examples/link_hut/main.c.o	1db59c214580f695
+75	10129	1757042752037848591	external/link/examples/CMakeFiles/LinkHutSilent.dir/linkaudio/AudioEngine.cpp.o	3556571492fd1beb
+74	10154	1757042752036704000	external/link/examples/CMakeFiles/LinkHut.dir/linkaudio/AudioEngine.cpp.o	a754df0ddf917011
+75	10230	1757042752037468047	external/link/examples/CMakeFiles/LinkHut.dir/linkaudio/AudioPlatform_CoreAudio.cpp.o	55906d6c55802d0
+76	16207	1757042752039007682	external/link/examples/CMakeFiles/LinkHutSilent.dir/linkhut/main.cpp.o	a4fed9f4cb90ae5c
+74	16344	1757042752037110461	external/link/examples/CMakeFiles/LinkHut.dir/linkhut/main.cpp.o	52f02fa3255470ca
+73	16371	1757042752036000329	external/link/CMakeFiles/abl_link.dir/extensions/abl_link/src/abl_link.cpp.o	b921db501b2754c4
+16371	16474	1757042768334707105	external/link/libabl_link.a	9eacc718eadc392d
+16344	16528	1757042768307342219	bin/LinkHut	b6a3f8d612881d01
+16212	16528	1757042768175188065	bin/LinkHutSilent	eaf92b9b10793d36
+16477	16665	1757042768440169085	bin/link_hut	79567824d2c6217f
+16474	16723	1757042768684084926	MetronomeLink_artefacts/JuceLibraryCode/MetronomeLink/PkgInfo	23068366720e8c71
+16474	16723	1757042768684084926	/Users/jonahchan/metronome-github/build/MetronomeLink_artefacts/JuceLibraryCode/MetronomeLink/PkgInfo	23068366720e8c71
+16476	16724	1757042768685507019	MetronomeLink_artefacts/JuceLibraryCode/JuceHeader.h	3cf0fc21c16190d2
+16476	16724	1757042768685507019	/Users/jonahchan/metronome-github/build/MetronomeLink_artefacts/JuceLibraryCode/JuceHeader.h	3cf0fc21c16190d2
+16744	17148	1757042768708203542	CMakeFiles/MetronomeLink.dir/external/JUCE/modules/juce_core/juce_core_CompilationTime.cpp.o	a766738a73874bb2
+16735	21009	1757042768699123441	CMakeFiles/MetronomeLink.dir/external/JUCE/modules/juce_graphics/juce_graphics_Sheenbidi.c.o	e0960e4b926419bd
+21010	21194	1757042772973186196	CMakeFiles/MetronomeLink.dir/external/JUCE/modules/juce_audio_processors/juce_audio_processors_ara.cpp.o	1a4e65ee347c2090
+21194	21304	1757042773157590107	CMakeFiles/MetronomeLink.dir/external/JUCE/modules/juce_audio_processors/juce_audio_processors_lv2_libs.cpp.o	c896ed7d23d0e688
+16751	38673	1757042768713759287	CMakeFiles/MetronomeLink.dir/external/JUCE/modules/juce_data_structures/juce_data_structures.mm.o	567a41fb95be25b2
+16741	45285	1757042768704736519	CMakeFiles/MetronomeLink.dir/external/JUCE/modules/juce_events/juce_events.mm.o	c6113ea167ee0594
+16726	55822	1757042768689124417	CMakeFiles/MetronomeLink.dir/source/AudioEngine.cpp.o	ddc0583e15f75a1b
+16724	55857	1757042768687126863	CMakeFiles/MetronomeLink.dir/source/Main.cpp.o	76e680f66b2bcdda
+17148	58593	1757042769111101462	CMakeFiles/MetronomeLink.dir/external/JUCE/modules/juce_audio_utils/juce_audio_utils.mm.o	7c471dfdb89a40d3
+16727	60894	1757042768690035798	CMakeFiles/MetronomeLink.dir/external/JUCE/modules/juce_gui_extra/juce_gui_extra.mm.o	9781a383ab70470a
+38677	65892	1757042790640182190	CMakeFiles/MetronomeLink.dir/external/JUCE/modules/juce_audio_basics/juce_audio_basics.mm.o	c675deb5b2d35ab6
+16725	68656	1757042768688297662	CMakeFiles/MetronomeLink.dir/source/MainComponent.cpp.o	948e845d25144dd8
+55824	73441	1757042807787851338	CMakeFiles/MetronomeLink.dir/external/JUCE/modules/juce_audio_devices/juce_audio_devices.mm.o	38b1463105892f9f
+21304	73488	1757042773267415282	CMakeFiles/MetronomeLink.dir/external/JUCE/modules/juce_audio_processors/juce_audio_processors.mm.o	54138027ed3bea3c
+55858	75862	1757042807821017429	CMakeFiles/MetronomeLink.dir/external/JUCE/modules/juce_dsp/juce_dsp.mm.o	87cbb59b23918d3d
+16747	77521	1757042768711522063	CMakeFiles/MetronomeLink.dir/external/JUCE/modules/juce_core/juce_core.mm.o	76c0bb212a572fba
+45287	77606	1757042797251394066	CMakeFiles/MetronomeLink.dir/external/JUCE/modules/juce_audio_formats/juce_audio_formats.mm.o	973a310952a3f5aa
+16733	88639	1757042768696382131	CMakeFiles/MetronomeLink.dir/external/JUCE/modules/juce_graphics/juce_graphics_Harfbuzz.cpp.o	1ca0774298419fb9
+16738	89658	1757042768701599082	CMakeFiles/MetronomeLink.dir/external/JUCE/modules/juce_graphics/juce_graphics.mm.o	7c5c347dbc321bed
+16729	106969	1757042768692725816	CMakeFiles/MetronomeLink.dir/external/JUCE/modules/juce_gui_basics/juce_gui_basics.mm.o	e7ff13e11a824e8c
+106972	107471	1757042858935634980	MetronomeLink_artefacts/Release/Metronome Link.app/Contents/MacOS/Metronome Link	818c33d92e61bf2
+5	89	1757046065613820065	/Users/jonahchan/metronome-github/build/CMakeFiles/cmake.verify_globs	bd5f08cc95124820
+141	14138	1757046065749676506	CMakeFiles/MetronomeLink.dir/source/MainComponent.cpp.o	948e845d25144dd8
+14138	14811	1757046079746862410	MetronomeLink_artefacts/Release/Metronome Link.app/Contents/MacOS/Metronome Link	818c33d92e61bf2
+6	86	1757047011597767219	/Users/jonahchan/metronome-github/build/CMakeFiles/cmake.verify_globs	bd5f08cc95124820
+124	12927	1757047011715756975	CMakeFiles/MetronomeLink.dir/source/MainComponent.cpp.o	948e845d25144dd8
+12928	13442	1757047024519731624	MetronomeLink_artefacts/Release/Metronome Link.app/Contents/MacOS/Metronome Link	818c33d92e61bf2
+4	86	1757047065380667245	/Users/jonahchan/metronome-github/build/CMakeFiles/cmake.verify_globs	bd5f08cc95124820
+125	11011	1757047065501856907	CMakeFiles/MetronomeLink.dir/source/MainComponent.cpp.o	948e845d25144dd8
+11012	11581	1757047076388224639	MetronomeLink_artefacts/Release/Metronome Link.app/Contents/MacOS/Metronome Link	818c33d92e61bf2
+4	85	1757047181424320438	/Users/jonahchan/metronome-github/build/CMakeFiles/cmake.verify_globs	bd5f08cc95124820
+128	13860	1757047181547941176	CMakeFiles/MetronomeLink.dir/source/MainComponent.cpp.o	948e845d25144dd8
+13860	14478	1757047195280374088	MetronomeLink_artefacts/Release/Metronome Link.app/Contents/MacOS/Metronome Link	818c33d92e61bf2

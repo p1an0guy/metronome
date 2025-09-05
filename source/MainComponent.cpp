@@ -13,6 +13,12 @@ MainComponent::MainComponent() {
       topLevel->setAlwaysOnTop(stayOnTopToggle.getToggleState());
     }
   };
+  // Add quantum input UI
+  addAndMakeVisible(quantumLabel);
+  addAndMakeVisible(quantumInput);
+  quantumInput.setText("4");
+  quantumInput.setInputRestrictions(2, "0123456789");
+  quantumInput.onTextChange = [this]() { updateQuantumFromInput(); };
   startTimerHz(60);
 }
 
@@ -26,10 +32,9 @@ void MainComponent::paint(juce::Graphics &g) {
   int q = snap.quantum.load();
   double tempo = snap.tempo.load();
 
-  // Calculate beat in bar (quarter note)
-  int bars = static_cast<int>(std::floor(beat / q));
-  double inBar = beat - bars * q;
-  int beatInBar = static_cast<int>(std::floor(inBar)) + 1;
+  // Calculate beat in bar (1..quantum), works for any time signature
+  int quantum = q > 0 ? q : 4;
+  int beatInBar = ((int)std::floor(beat)) % quantum + 1;
 
   // Elapsed time logic (user-controlled)
   double now = juce::Time::getMillisecondCounterHiRes();
@@ -56,10 +61,22 @@ void MainComponent::paint(juce::Graphics &g) {
   // Store bounds for mouse interaction
   elapsedTimeBounds = elapsedArea;
 
-  // Draw only the current quarter beat (beat in bar)
+  // Draw only the current beat in bar (1..quantum)
   g.setFont(48.0f);
   juce::String info = juce::String(beatInBar);
-  g.drawFittedText(info, getLocalBounds().withTrimmedTop(topSectionH + 10), juce::Justification::centred, 1);
+  auto beatArea = getLocalBounds().withTrimmedTop(topSectionH + 10);
+  g.drawFittedText(info, beatArea, juce::Justification::centred, 1);
+
+  // Draw pulsing rounded rectangle under beat counter
+  int rectW = 120, rectH = 40;
+  int rectX = (getWidth() - rectW) / 2;
+  int rectY = beatArea.getY() + 60;
+  float phase = beat - std::floor(beat); // 0..1 within current beat
+  float pulse = 1.0f - phase;            // 1 at start of beat, fades to 0
+  juce::Colour baseColour = (beatInBar == 1) ? juce::Colours::red : juce::Colours::green;
+  juce::Colour flashColour = baseColour.interpolatedWith(juce::Colours::black, 1.0f - pulse);
+  g.setColour(flashColour);
+  g.fillRoundedRectangle((float)rectX, (float)rectY, (float)rectW, (float)rectH, 16.0f);
 }
 juce::String MainComponent::hhmmss(double s) {
   int hours = static_cast<int>(s / 3600);
@@ -72,6 +89,21 @@ void MainComponent::resized() {
   int btnH = 40;
   int y = getHeight() - btnH - 10;
   stayOnTopToggle.setBounds(10, y, 130, btnH);
+
+  // Place quantum field below the elapsed time counter at the top right
+  int fieldW = 60, fieldH = 24, labelW = 110, spacing = 8;
+  int topSectionH = 40;
+  int elapsedY = topSectionH + 8;
+  int rightX = getWidth() - fieldW - 16;
+  quantumLabel.setBounds(rightX - labelW, elapsedY, labelW, fieldH);
+  quantumInput.setBounds(rightX, elapsedY, fieldW, fieldH);
+}
+
+void MainComponent::updateQuantumFromInput() {
+  int q = quantumInput.getText().getIntValue();
+  if (q > 0)
+    link.setQuantum(q);
+  repaint();
 }
 
 void MainComponent::mouseUp(const juce::MouseEvent &event) {

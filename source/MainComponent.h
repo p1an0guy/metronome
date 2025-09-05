@@ -24,6 +24,10 @@ private:
   juce::ToggleButton stayOnTopToggle{"Stay on Top"};
   juce::Rectangle<int> elapsedTimeBounds; // clickable area for elapsed time
 
+  juce::Label quantumLabel{"QuantumLabel", "Beats per bar:"};
+  juce::TextEditor quantumInput;
+  void updateQuantumFromInput();
+
   void mouseUp(const juce::MouseEvent &event) override;
 
   JUCE_DECLARE_NON_COPYABLE_WITH_LEAK_DETECTOR(MainComponent)
